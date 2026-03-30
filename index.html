@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Fakta Dan Mitos Akuakultur</title>
+    <link rel="stylesheet" href="asset/style/style.css" />
+  </head>
+  <body>
+    <header>
+      <button class="nav-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="primary-navigation">
+        <a href="#home" class="active" data-section="home">Home</a>
+        <a href="#content" data-section="content">Content</a>
+        <a href="#quiz" data-section="quiz">Quiz</a>
+      </nav>
+    </header>
+    <main>
+      <section class="parallax" id="home">
+        <img src="asset/images/gambar6.png" alt="background" />
+        <img src="asset/images/gambar4.png" alt="awan1" id="awan1" />
+        <img src="asset/images/gambar5.png" alt="awan2" id="awan2" />
+        <h1 id="text">Fakta Dan Mitos Akuakultur</h1>
+        <img src="asset/images/gambar3.png" alt="gunung" id="gunung" />
+        <a href="#content" id="btn">Explore</a>
+        <img src="asset/images/gambar1.png" alt="air" id="air" />
+        <img src="asset/images/gambar2.png" alt="daratan" id="daratan" />
+      </section>
+
+      <div class="deep-sea-zone">
+      <section class="content" id="content">
+        <h2 class="content-title">Mitos dan Fakta Ikan Dewa (<i>Tor soro</i>) di Kuningan</h2>
+        <img src="asset/images/ikan1.png" alt="ikan1" class="ikan depth-1" />
+        <img src="asset/images/ikan2.png" alt="ikan2" class="ikan depth-2" />
+        <img src="asset/images/ikan3.png" alt="ikan1" class="ikan depth-3" />
+        <img src="asset/images/ikan4.png" alt="ikan1" class="ikan depth-4" />
+
+        <div class="bubbles-container"></div>
+
+        <div class="ocean-bg">
+          <div class="depth-gradient"></div>
+        </div>
+
+        <aside class="foto-aside">
+          <div class="foto-container">
+            <img src="asset/images/ikan-dewa.jpg" alt="ikan dewa" class="fish-foto" />
+            <canvas id="outputCanvas"></canvas>
+          </div>
+          <h3 class="fish-name">
+            Ikan Dewa<br /><span>(<i>Tor soro</i>)</span>
+          </h3>
+        </aside>
+
+        <div class="card">
+          <div class="card-nav">
+            <button class="nav-btn active" data-tab="latar-belakang">Latar Belakang</button>
+            <button class="nav-btn" data-tab="mitos">Mitos</button>
+            <button class="nav-btn" data-tab="fakta">Fakta</button>
+          </div>
+
+          <div class="card-content">
+            <div class="tab-content active" id="latar-belakang">
+              <div class="content-wrapper">
+                <h4>Latar Belakang</h4>
+                <p>
+                  Ikan dewa (<strong><i>Tor soro</i></strong
+                  >) merupakan ikan air tawar yang hidup di kolam-kolam mata air alami di Kabupaten Kuningan, Jawa Barat, seperti di kawasan Cibulan dan sekitarnya. Keberadaan ikan ini sudah dikenal sejak lama dan menjadi bagian dari
+                  sejarah serta budaya masyarakat setempat.
+                </p>
+                <p>
+                  Ikan dewa hidup di lingkungan air yang sangat jernih, berasal dari sumber mata air pegunungan yang terus mengalir, sehingga menciptakan habitat yang stabil dan alami. Selain memiliki nilai ekologis, ikan ini juga memiliki
+                  nilai budaya dan ekonomi karena menjadi daya tarik wisata yang cukup terkenal.
+                </p>
+                <p>Keunikan ikan dewa tidak hanya terletak pada habitatnya, tetapi juga pada kepercayaan masyarakat yang menganggapnya sebagai ikan keramat yang harus dijaga keberadaannya.</p>
+              </div>
+            </div>
+
+            <div class="tab-content" id="mitos">
+              <div class="content-wrapper">
+                <h4>Mitos yang Berkembang</h4>
+                <p>
+                  Masyarakat Kuningan mempercayai berbagai mitos terkait ikan dewa yang diwariskan secara turun-temurun. Salah satu mitos yang paling terkenal adalah bahwa ikan dewa merupakan
+                  <strong>jelmaan prajurit Prabu Siliwangi</strong> atau memiliki kaitan dengan tokoh spiritual seperti Sunan Gunung Jati.
+                </p>
+                <p>Selain itu, terdapat kepercayaan bahwa ikan ini <strong>tidak boleh ditangkap, dimakan, atau dibawa keluar dari kolam</strong>, karena dapat mendatangkan kesialan bagi siapa saja yang melanggarnya.</p>
+                <p>
+                  Ikan dewa juga diyakini memiliki <strong>keuatkan gaib</strong>, seperti membawa keberuntungan bagi orang yang berinteraksi dengannya, serta jumlahnya yang dianggap tidak pernah berkurang karena akan selalu ada pengganti
+                  secara misterius. Mitos-mitos ini membuat masyarakat sangat menghormati dan menjaga keberadaan ikan tersebut.
+                </p>
+              </div>
+            </div>
+
+            <div class="tab-content" id="fakta">
+              <div class="content-wrapper">
+                <h4>Fakta Ilmiah</h4>
+                <p>
+                  Keberadaan ikan dewa di Kuningan memiliki keterkaitan antara aspek <strong>ekologi dan ekonomi</strong>. Dari sisi ekologi, ikan dewa merupakan spesies langka yang habitat alaminya terbatas di kawasan lereng
+                  <strong>Gunung Ciremai</strong> dan sekitarnya.
+                </p>
+                <p>
+                  Untuk menjaga kelestariannya, berkembang berbagai mitos di masyarakat yang melarang penangkapan, konsumsi, maupun pemindahan ikan dari kolam asalnya. Meskipun bersifat kepercayaan, mitos ini secara nyata berfungsi sebagai
+                  <strong>sarana konservasi</strong>.
+                </p>
+                <p>
+                  Dari aspek ekonomi, ikan dewa memiliki potensi untuk dikembangkan sebagai <strong>sumber pangan</strong> karena kandungan gizinya yang tinggi, serta sebagai ikan hias yang bernilai jual. Keberadaan ikan dewa juga menjadi
+                  <strong>daya tarik wisata</strong> yang dapat meningkatkan perekonomian masyarakat setempat.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="quiz-section" id="quiz">
+        <img src="asset/images/ikan1.png" alt="ikan dekorasi" class="ikan quiz-ikan quiz-depth-1" />
+        <img src="asset/images/ikan2.png" alt="ikan dekorasi" class="ikan quiz-ikan quiz-depth-2" />
+        <img src="asset/images/ikan3.png" alt="ikan dekorasi" class="ikan quiz-ikan quiz-depth-3" />
+        <img src="asset/images/ikan4.png" alt="ikan dekorasi" class="ikan quiz-ikan quiz-depth-4" />
+
+        <div class="bubbles-container"></div>
+
+        <div class="ocean-bg">
+          <div class="depth-gradient"></div>
+        </div>
+
+        <div class="container">
+          <h2>Test Pengetahuanmu!</h2>
+          <p class="quiz-subtitle">Seberapa paham kamu tentang Ikan Dewa <i>Tor soro</i>?</p>
+
+          <div class="quiz-container" id="quizContainer">
+            <!-- Quiz akan dimuat via JS -->
+          </div>
+
+          <div class="quiz-stats" id="quizStats" style="display: none">
+            <div class="score-circle"><span id="finalScore">0</span>%</div>
+            <h3 id="scoreTitle">Hasil Quiz</h3>
+            <p id="scoreMessage"></p>
+            <div class="action-buttons">
+              <button class="btn-replay" onclick="restartQuiz()">Main Lagi</button>
+              <button class="btn-share" onclick="shareScore()">📱 Bagikan Score</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    <footer class="site-footer">
+      <div class="footer-glow"></div>
+      <div class="footer-content">
+        <div class="footer-brand">
+          <p class="footer-label">Website Edukasi Akuakultur</p>
+          <h2>Kelompok 3</h2>
+          <p class="footer-desc">Proyek Fakta dan Mitos Ikan Dewa (<i>Tor soro</i>) yang dibuat untuk menampilkan informasi edukatif dengan nuansa visual bawah laut.</p>
+        </div>
+
+        <div class="footer-members-wrapper">
+          <h3>Anggota Kelompok</h3>
+          <ol class="footer-members">
+            <li><span>Alsya</span><strong>055</strong></li>
+            <li><span>Fadli</span><strong>071</strong></li>
+            <li><span>Inggrit</span><strong>073</strong></li>
+            <li><span>Olga</span><strong>080</strong></li>
+            <li><span>Anita</span><strong>081</strong></li>
+            <li><span>Ayunda</span><strong>084</strong></li>
+            <li><span>Rahma</span><strong>089</strong></li>
+            <li><span>Fitri</span><strong>090</strong></li>
+            <li><span>Angga</span><strong>091</strong></li>
+            <li><span>Navilla</span><strong>099</strong></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Kelompok 3. All rights reserved.</p>
+      </div>
+    </footer>
+      </div>
+    </main>
+    <script src="asset/script/index.js"></script>
+  </body>
+</html>
